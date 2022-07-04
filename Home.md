@@ -5,11 +5,5 @@ Como primer idea se plantea un sistema para acceder a un laboratorio. Se tienen 
 ## Objetivos
 ## Alcance
 
-# Desarrollo y modelamiento
-
-## Planteamiento Base del Diseño
-Para lograr el objetivo del proyecto se plantean las primeras ideas en cuanto a diseño del dispositivo, se plantean las primeras ideas básicas en forma grafica con el fin de ordenar y establecer como  distribuir las tareas que corresponde a Hardware y Software. Esta ideación esta sujeta a cambios o ajuste debido a las limitaciones del mismo.
-
-![Ideacion](https://github.com/jdpulidoca/accesso-laboratorio/blob/main/Documentacion/Imagenes/Ideacion.jpeg)
 
 # Referencias
