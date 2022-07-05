@@ -25,3 +25,4 @@ Como primer idea se plantea un sistema para acceder a un laboratorio. Se tienen 
 
 [4] EasyEDA, Modulo regulador de voltaje +12v a +5v Resources, EasyEDA. [En linea]: https://easyeda.com/module/Modulo_regulador_de_voltaje_12v_a_5v-5e65fd3ee0804f198c04455e81b3a629
 
+[5] Inventable, COMO CONTROLAR UN RELÉ CON UN TRANSISTOR, Inventable. [En linea]: https://www.inventable.eu/controlar-rele-con-transistor/
