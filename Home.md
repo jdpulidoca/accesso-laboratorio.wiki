@@ -16,3 +16,12 @@ Como primer idea se plantea un sistema para acceder a un laboratorio. Se tienen 
 * Informarle al usuario inmediatamente, si esta autorizado o no para acceder al laboratorio
 
 # Referencias
+
+[1] Koyanagi Fernando, ESP32 With RFID: Access Control, Instructables Circuits. [En linea]: https://www.instructables.com/ESP32-With-RFID-Access-Control/
+
+[2] Simple Projects, Interfacing Arduino with I2C LCD, Simple Projects, 2018. [En linea]: https://simple-circuit.com/arduino-i2c-lcd-pcf8574/
+
+[3] Llamas Luis, ADAPTAR 3.3V A 5V (Y VICEVERSA) EN ARDUINO CON LEVEL SHIFTER, LuisLlamas, 2018. [En linea]: https://www.luisllamas.es/arduino-level-shifter/
+
+[4] EasyEDA, Modulo regulador de voltaje +12v a +5v Resources, EasyEDA. [En linea]: https://easyeda.com/module/Modulo_regulador_de_voltaje_12v_a_5v-5e65fd3ee0804f198c04455e81b3a629
+
