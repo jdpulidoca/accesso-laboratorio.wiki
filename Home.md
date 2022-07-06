@@ -1,7 +1,7 @@
 ## Proyecto Sistemas Embebidos 2022-1 : Control de Acceso para Laboratorios
 
 <p align="center">
-  <img src="./Documentacion/Imagenes/Brochure.jpg" width="350" title="Pantalla LCD">
+  <img src="https://github.com/jdpulidoca/accesso-laboratorio/blob/main/Documentacion/Imagenes/Brochure.jpg" width="700" title="Pantalla LCD">
 </p>
 
 # Descripción
